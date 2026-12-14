@@ -14,6 +14,8 @@
 (map! :leader :desc "toggle inline hints" :nv "c h" #'toggle-inline-hints)
 (map! :mode dired-mode :nv "+" #'dired-create-path)
 (map! :nv "-" #'dired-jump)
+(map! "C->" #'doom/increase-font-size)
+(map! "C-<" #'doom/decrease-font-size)
 
 (provide 'keybinds)
 ;;; keybinds.el ends here
