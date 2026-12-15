@@ -10,6 +10,9 @@
 
 (package! autothemer)
 (package! colorful-mode)
+(package! luau-mode
+  :recipe (:host github :repo "laluxx/luau-mode"))
+
 
 ;; To install SOME-PACKAGE from MELPA, ELPA or emacsmirror:
 ;; (package! some-package)

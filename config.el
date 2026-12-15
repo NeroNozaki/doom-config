@@ -8,6 +8,8 @@
 (load! "modules/misc")
 (load! "modules/my-functions")
 (load! "modules/eglot")
+(load! "modules/modes")
+(load! "modules/completion")
 (load! "visual")
 
 
