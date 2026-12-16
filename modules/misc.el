@@ -9,6 +9,10 @@
 (setq global-hl-line-mode nil)
 
 (setq native-comp-async-report-warnings-errors 'silent)
+;; Keep native compilation from saturating every core after a rebuild (a new
+;; Emacs store path invalidates the whole .eln cache). Matches the job count
+;; used by `emacs-eln-warm', so opening Emacs mid-warm-up can't stack to 6 jobs.
+(setq native-comp-async-jobs-number 2)
 (setq warning-minimum-level :error)
 
 (setq scroll-conservatively 10) ;; Smooth scrolling
