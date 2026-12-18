@@ -44,5 +44,6 @@
 
 (global-subword-mode 1)
 (global-colorful-mode 1)
+(context-menu-mode 1)
 
 (provide 'misc)

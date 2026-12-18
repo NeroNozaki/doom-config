@@ -12,10 +12,15 @@
 (map! :leader :desc "kill buffer" :nv "k" #'kill-current-buffer)
 (map! :mode dired-mode :nv "DEL" #'dired-unmark-backward)
 (map! :leader :desc "toggle inline hints" :nv "c h" #'toggle-inline-hints)
-(map! :mode dired-mode :nv "+" #'dired-create-path)
+(after! dired (map! :mode dired-mode :nv "+" #'dired-create-path))
 (map! :nv "-" #'dired-jump)
 (map! "C->" #'doom/increase-font-size)
 (map! "C-<" #'doom/decrease-font-size)
+(after! vertico
+  (map! :map vertico-map
+        "DEL" #'backward-delete-char)
+  (map! :map vertico-map
+        "C-<backspace>" #'vertico-directory-delete-word))
 
 (provide 'keybinds)
 ;;; keybinds.el ends here

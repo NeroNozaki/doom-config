@@ -12,6 +12,9 @@
 (load! "modules/completion")
 (load! "visual")
 
+(setq line-move-visual t)
+(setq evil-respect-visual-line-mode t)
+
 
 ;; Some functionality uses this to identify you, e.g. GPG configuration, email
 ;; clients, file templates and snippets. It is optional.
@@ -42,7 +45,7 @@
 ;; available. You can either set `doom-theme' or manually load a theme with the
 ;; `load-theme' function. This is the default:
 ;; (setq doom-theme 'doom-acario-dark)
-(setq doom-theme 'noctalia)
+(setq doom-theme 'red-ash)
 ;; Specify both a dark and light theme, like so and Doom will choose which one
 ;; to load based on your system light/dark setting:
 ;;
