@@ -7,6 +7,10 @@
 
 (map! :leader :desc "close window" :nv "0" #'+workspace/close-window-or-workspace)
 (map! :leader :desc "close all windows but this one" :nv "1" #'delete-other-windows)
+(map! :leader :desc "split window below" :nv "2" #'split-window-below)
+(map! :leader :desc "split window right" :nv "3" #'split-window-right)
+
+
 (map! :leader :desc "eval-buffer" :nv "e b" #'eval-buffer)
 (map! :leader :desc "execute extended command" :nv "SPC" #'execute-extended-command)
 (map! :leader :desc "kill buffer" :nv "k" #'kill-current-buffer)
@@ -21,6 +25,7 @@
         "DEL" #'backward-delete-char)
   (map! :map vertico-map
         "C-<backspace>" #'vertico-directory-delete-word))
+(map! :leader :desc "ripgrep on current project" :nv "s g" #'consult-ripgrep)
 
 (provide 'keybinds)
 ;;; keybinds.el ends here
