@@ -12,6 +12,8 @@
 
 
 (map! :leader :desc "eval-buffer" :nv "e b" #'eval-buffer)
+(map! :leader :desc "buffer write" :nv "b w" #'save-buffer)
+
 (map! :leader :desc "execute extended command" :nv "SPC" #'execute-extended-command)
 (map! :leader :desc "kill buffer" :nv "k" #'kill-current-buffer)
 (map! :mode dired-mode :nv "DEL" #'dired-unmark-backward)
