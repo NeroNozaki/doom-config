@@ -28,6 +28,7 @@
   (map! :map vertico-map
         "C-<backspace>" #'vertico-directory-delete-word))
 (map! :leader :desc "ripgrep on current project" :nv "s g" #'consult-ripgrep)
+(move-text-default-bindings)
 
 (provide 'keybinds)
 ;;; keybinds.el ends here

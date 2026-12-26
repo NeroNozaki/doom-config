@@ -15,6 +15,7 @@
 
 (package! org-superstar)
 (package! fish-mode)
+(package! move-text)
 
 ;; To install SOME-PACKAGE from MELPA, ELPA or emacsmirror:
 ;; (package! some-package)
